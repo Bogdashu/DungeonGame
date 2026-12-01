@@ -1,0 +1,91 @@
+{
+  "Version": 6,
+  "PlayerX": 5,
+  "PlayerY": 13,
+  "PlayerHealth": 100,
+  "TurnCount": 37,
+  "Ammunition": 4,
+  "DirectionX": 1,
+  "DirectionY": 0,
+  "Collected": [
+    true,
+    false,
+    false,
+    true,
+    false
+  ],
+  "Enemies": [
+    {
+      "Kind": "Stationary",
+      "X": 7,
+      "Y": 2,
+      "Health": 100
+    },
+    {
+      "Kind": "Stationary",
+      "X": 7,
+      "Y": 5,
+      "Health": 100
+    },
+    {
+      "Kind": "Moving",
+      "X": 2,
+      "Y": 8,
+      "Health": 0
+    },
+    {
+      "Kind": "Moving",
+      "X": 5,
+      "Y": 6,
+      "Health": 50
+    },
+    {
+      "Kind": "Stationary",
+      "X": 22,
+      "Y": 7,
+      "Health": 100
+    },
+    {
+      "Kind": "Moving",
+      "X": 1,
+      "Y": 9,
+      "Health": 0
+    },
+    {
+      "Kind": "Moving",
+      "X": 4,
+      "Y": 5,
+      "Health": 0
+    },
+    {
+      "Kind": "Moving",
+      "X": 1,
+      "Y": 8,
+      "Health": 0
+    },
+    {
+      "Kind": "Stationary",
+      "X": 11,
+      "Y": 11,
+      "Health": 100
+    },
+    {
+      "Kind": "Moving",
+      "X": 5,
+      "Y": 7,
+      "Health": 50
+    },
+    {
+      "Kind": "Moving",
+      "X": 4,
+      "Y": 7,
+      "Health": 50
+    },
+    {
+      "Kind": "Moving",
+      "X": 1,
+      "Y": 9,
+      "Health": 0
+    }
+  ]
+}

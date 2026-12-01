@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>DungeonAdventure.Wpf</RootNamespace>
+    <AssemblyName>DungeonAdventure.Wpf</AssemblyName>
+
+    <!-- По умолчанию публикуем framework-dependent: .NET Desktop Runtime
+         устанавливается на целевом компьютере, а не встраивается в EXE. -->
+    <SelfContained>false</SelfContained>
+    <UseAppHost>true</UseAppHost>
+    <PublishSingleFile>false</PublishSingleFile>
+    <PublishReadyToRun>false</PublishReadyToRun>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DungeonGame\DungeonGame.csproj" />
+  </ItemGroup>
+</Project>
